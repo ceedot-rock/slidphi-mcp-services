@@ -1,5 +1,9 @@
 # slidphi-services
 
+> **Status (2026-12-07): x402/health sidecar services — not the lab's main MCP.**
+> The product MCP surfaces are ArN `/mcp` and www `/api/mcp` (see
+> https://slidphilabs.com). This repo holds supporting services only.
+
 [![Audited checks](https://github.com/ceedot-rock/slidphi-mcp-services/actions/workflows/audited-checks.yml/badge.svg)](https://github.com/ceedot-rock/slidphi-mcp-services/actions/workflows/audited-checks.yml)
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](LICENSE)
 
