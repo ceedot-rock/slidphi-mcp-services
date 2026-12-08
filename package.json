@@ -30,5 +30,10 @@
     "test": "node --test test/smoke.test.mjs"
   },
   "type": "module",
-  "version": "1.0.0"
+  "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ceedot-rock/slidphi-mcp-services.git"
+  },
+  "homepage": "https://www.slidphilabs.com"
 }
