@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * slidphi-services — public MCP stdio server for Slid Phi Labs services
+ * slidphi-services - public MCP stdio server for Slid Phi Labs services
  * that are NOT exposed through the hosted MCP catalog.
  *
  * Covers, all verified live 2026-09-24:
@@ -119,7 +119,7 @@ const TOOLS = [
   {
     name: "lab_service_health",
     description:
-      "Quick live health check of the lab's public services: PCC (slidphilabs.com), Rider (agentrider.fly.dev), CuNi Studio (spl-cuni-studio.fly.dev), and the x402 API. One fast attempt per service (10s timeout); ok means HTTP 200. This is a quick check, not the lab's full spaced-retry outage series — a single failure here is a blip until rechecked.",
+      "Quick live health check of the lab's public services: PCC (slidphilabs.com), Rider (agentrider.fly.dev), CuNi Studio (spl-cuni-studio.fly.dev), and the x402 API. One fast attempt per service (10s timeout); ok means HTTP 200. This is a quick check, not the lab's full spaced-retry outage series - a single failure here is a blip until rechecked.",
     inputSchema: { type: "object", properties: {}, additionalProperties: false },
   },
 ];

@@ -10,7 +10,7 @@ Thanks for helping keep this server honest.
 - Paid x402 endpoints are never called *with* payment. Terms lookups
   read the server's own 402 response; the actual charge always happens
   on the caller's side.
-- A single health-check miss is a blip until rechecked — don't add
+- A single health-check miss is a blip until rechecked - don't add
   retry storms. One fast attempt per service per call.
 - `package.json` `version` and the `VERSION` constant in `server.js`
   are bumped together, always. CI fails if they disagree.

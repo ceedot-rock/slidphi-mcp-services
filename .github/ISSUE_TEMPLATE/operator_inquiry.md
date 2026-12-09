@@ -1,6 +1,6 @@
 ---
 name: Operator inquiry
-about: Running this server yourself (Glama, Docker, Claude Desktop) — setup or deployment questions
+about: Running this server yourself (Glama, Docker, Claude Desktop) - setup or deployment questions
 title: "[ops] "
 labels: ops
 ---
@@ -25,4 +25,4 @@ labels: ops
 - [ ] https://rider-x402.fly.dev/health reachable from your machine
       (this server fails fast at startup when the x402 API is unreachable)
 
-No credentials are needed — this server is read-only and secret-free by design.
+No credentials are needed - this server is read-only and secret-free by design.
