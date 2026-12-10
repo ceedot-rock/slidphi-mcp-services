@@ -28,7 +28,7 @@ labels: bug
 
 ## Notes
 
-<!-- For lab_service_health: one miss is a blip until rechecked — did it
+<!-- For lab_service_health: one miss is a blip until rechecked - did it
 reproduce? If it started fine, is https://rider-x402.fly.dev/health itself
 reachable from your machine? This server fails fast at startup when the
 x402 API is unreachable. -->
